@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bb-morning-milk-bread",
+    "title": "Morning Milk & Bread",
+    "store": "bigbasket",
+    "note": "Daily dairy & breakfast · COD",
+    "items": [
+      {
+        "name": "Amul Taaza Toned Milk 1L",
+        "url": "https://www.bigbasket.com/pd/PLACEHOLDER_AMUL_TAAZA_1L/",
+        "fallbackUrl": "https://www.bigbasket.com/pd/PLACEHOLDER_MOTHER_DAIRY_1L/",
+        "qty": 2
+      },
+      {
+        "name": "Whole Wheat Brown Bread 400g",
+        "url": "https://www.bigbasket.com/pd/PLACEHOLDER_BROWN_BREAD/",
+        "fallbackUrl": "https://www.bigbasket.com/pd/PLACEHOLDER_WHITE_BREAD/",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "bb-fresh-essentials",
+    "title": "Curd, Eggs & Bananas",
+    "store": "bigbasket",
+    "note": "Kitchen refill · COD",
+    "items": [
+      {
+        "name": "Fresh Dahi / Curd 400g",
+        "url": "https://www.bigbasket.com/pd/PLACEHOLDER_CURD_400G/",
+        "fallbackUrl": "https://www.bigbasket.com/pd/PLACEHOLDER_CURD_ALT/",
+        "qty": 1
+      },
+      {
+        "name": "Farm Eggs (6 pcs)",
+        "url": "https://www.bigbasket.com/pd/PLACEHOLDER_EGGS_6/",
+        "fallbackUrl": "https://www.bigbasket.com/pd/PLACEHOLDER_EGGS_12/",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "nm-monthly-medicines",
+    "title": "Monthly Medicines",
+    "store": "netmeds",
+    "note": "Regular pharmacy refill · COD",
+    "items": [
+      {
+        "name": "Sample Daily Multivitamin (30 tabs)",
+        "url": "https://www.netmeds.com/prescriptions/PLACEHOLDER_MULTIVITAMIN",
+        "fallbackUrl": "https://www.netmeds.com/prescriptions/PLACEHOLDER_MULTIVITAMIN_ALT",
+        "qty": 1
+      },
+      {
+        "name": "Sample Electrolyte ORS Sachets",
+        "url": "https://www.netmeds.com/non-prescriptions/PLACEHOLDER_ORS",
+        "fallbackUrl": "https://www.netmeds.com/non-prescriptions/PLACEHOLDER_ORS_ALT",
+        "qty": 2
+      }
+    ]
+  }
+]

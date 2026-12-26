@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="COD Orders" />
+    <meta
+      name="description"
+      content="Simple one-tap Cash on Delivery reorders for BigBasket and Netmeds."
+    />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <title>One-Tap COD Orders</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div class="brand-row">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M6 8h12l1 12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2L6 8Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M9 8V6a3 3 0 1 1 6 0v2"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          <div>
+            <h1>One-Tap COD Orders</h1>
+            <p class="subtitle">Pay Cash on Delivery · BigBasket &amp; Netmeds</p>
+          </div>
+        </div>
+        <div class="header-badges">
+          <span id="modeBadge" class="mode-badge mode-dry" hidden>DRY RUN</span>
+          <button
+            id="pinToggleBtn"
+            type="button"
+            class="pin-toggle-btn"
+            aria-expanded="false"
+            aria-controls="pinPanel"
+          >
+            PIN
+          </button>
+        </div>
+      </header>
+
+      <section
+        id="statusBanner"
+        class="status-banner status-idle"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      >
+        <p id="statusTitle" class="status-title">Ready</p>
+        <p id="statusDetail" class="status-detail">
+          Tap a basket below to place a Cash on Delivery order.
+        </p>
+      </section>
+
+      <section id="pinPanel" class="pin-panel" hidden>
+        <label for="pinInput" class="pin-label">Family 4-digit PIN</label>
+        <p class="pin-help">
+          Saved on this phone so only family members can place orders.
+        </p>
+        <form id="pinForm" class="pin-form" novalidate>
+          <input
+            id="pinInput"
+            name="pin"
+            type="password"
+            inputmode="numeric"
+            pattern="[0-9]*"
+            maxlength="4"
+            autocomplete="one-time-code"
+            placeholder="••••"
+            aria-label="Enter 4-digit family PIN"
+            required
+          />
+          <button type="submit" class="btn-save-pin">Save PIN</button>
+          <button type="button" id="clearPinBtn" class="btn-clear-pin">
+            Clear
+          </button>
+        </form>
+        <p id="pinError" class="pin-error" role="alert" hidden></p>
+      </section>
+
+      <section aria-labelledby="bundlesHeading" class="bundles-section">
+        <div class="section-row">
+          <h2 id="bundlesHeading">Daily Baskets</h2>
+          <button type="button" id="refreshBtn" class="refresh-btn">
+            Refresh
+          </button>
+        </div>
+        <div id="bundleList" class="bundle-list" aria-busy="true">
+          <p class="loading-text">Loading baskets…</p>
+        </div>
+      </section>
+
+      <footer class="app-footer">
+        <p id="cooldownNote">
+          Each basket locks for 12 hours after an order to prevent accidental double-taps.
+        </p>
+        <p class="install-hint">
+          iPhone: Safari → Share → <strong>Add to Home Screen</strong> · Android: Chrome → Menu → <strong>Add to Home screen</strong>
+        </p>
+      </footer>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

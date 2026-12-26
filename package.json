@@ -1,0 +1,21 @@
+{
+  "name": "ordaily-one-tap-cod",
+  "version": "1.0.0",
+  "description": "Mobile-first One-Tap COD Orders PWA backed by Express + Playwright for BigBasket and Netmeds",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "login": "node scripts/login-setup.js",
+    "lint": "node scripts/check.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "playwright": "^1.50.0"
+  }
+}

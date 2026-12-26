@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/
+browser-profile/
+screenshots/
+*.log
+.DS_Store
+Thumbs.db
