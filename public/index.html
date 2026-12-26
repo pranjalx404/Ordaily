@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-  
+
   <head>
     <meta charset="UTF-8" />
     <meta
@@ -27,7 +27,7 @@
     <main class="app-shell">
       <header class="app-header">
         <div class="brand-row">
-          <div class="brand-icon" aria-hidden="true">
+          <div class="brand-icon">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
               <path
                 d="M6 8h12l1 12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2L6 8Z"
@@ -41,13 +41,15 @@
                 stroke-width="2"
                 stroke-linecap="round"
               />
-            </svg>
+            </svg> 
           </div>
+
           <div>
             <h1>One-Tap COD Orders</h1>
             <p class="subtitle">Pay Cash on Delivery · BigBasket &amp; Netmeds</p>
           </div>
         </div>
+
         <div class="header-badges">
           <span id="modeBadge" class="mode-badge mode-dry" hidden>DRY RUN</span>
           <button
@@ -66,13 +68,9 @@
         id="statusBanner"
         class="status-banner status-idle"
         role="status"
-        aria-live="polite"
-        aria-atomic="true"
       >
         <p id="statusTitle" class="status-title">Ready</p>
-        <p id="statusDetail" class="status-detail">
-          Tap a basket below to place a Cash on Delivery order.
-        </p>
+        <p id="statusDetail" class="status-detail"> Tap a preset below to place a COD order.</p>
       </section>
 
       <section id="pinPanel" class="pin-panel" hidden>
@@ -93,7 +91,8 @@
             aria-label="Enter 4-digit family PIN"
             required
           />
-          <button type="submit" class="btn-save-pin">Save PIN</button>
+
+          <button type="submit" class="btn-save-pin">Enter PIN</button>
           <button type="button" id="clearPinBtn" class="btn-clear-pin">
             Clear
           </button>
@@ -101,14 +100,14 @@
         <p id="pinError" class="pin-error" role="alert" hidden></p>
       </section>
 
-      <section aria-labelledby="bundlesHeading" class="bundles-section">
+      <section class="bundles-section">
         <div class="section-row">
           <h2 id="bundlesHeading">Daily Baskets</h2>
           <button type="button" id="refreshBtn" class="refresh-btn">
             Refresh
           </button>
         </div>
-        <div id="bundleList" class="bundle-list" aria-busy="true">
+        <div id="bundleList" class="bundle-list" >
           <p class="loading-text">Loading baskets…</p>
         </div>
       </section>
@@ -118,7 +117,7 @@
           Each basket locks for 12 hours after an order to prevent accidental double-taps.
         </p>
         <p class="install-hint">
-          iPhone: Safari → Share → <strong>Add to Home Screen</strong> · Android: Chrome → Menu → <strong>Add to Home screen</strong>
+          iPhone: Safari → Share → <strong>Add to Home Screen</strong> | Android: Chrome → Menu → <strong>Add to Home screen</strong>
         </p>
       </footer>
     </main>
